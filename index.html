@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Website Onderhoud Checklist voor MKB | NexBridge</title>
+  <meta name="description" content="Gratis website onderhoud checklist voor MKB-ondernemers. Maandelijkse, kwartaallijkse en jaarlijkse taken om je website veilig, snel en vindbaar te houden." />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: #f8f9fa;
+      color: #1a1a2e;
+      line-height: 1.7;
+    }
+
+    header {
+      background: #1a1a2e;
+      color: white;
+      padding: 48px 24px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: clamp(1.6rem, 4vw, 2.4rem);
+      font-weight: 700;
+      margin-bottom: 12px;
+      letter-spacing: -0.02em;
+    }
+
+    header p {
+      font-size: 1.05rem;
+      color: #a0aec0;
+      max-width: 560px;
+      margin: 0 auto;
+    }
+
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 48px 24px;
+    }
+
+    .intro {
+      background: white;
+      border-radius: 12px;
+      padding: 32px;
+      margin-bottom: 40px;
+      border-left: 4px solid #f6a623;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+    }
+
+    .intro p {
+      font-size: 1rem;
+      color: #4a5568;
+    }
+
+    .intro a {
+      color: #f6a623;
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    .intro a:hover { text-decoration: underline; }
+
+    .section {
+      background: white;
+      border-radius: 12px;
+      padding: 32px;
+      margin-bottom: 24px;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+    }
+
+    .section-header {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 4px 12px;
+      border-radius: 20px;
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+    }
+
+    .badge-monthly  { background: #e6f4ea; color: #2d7a46; }
+    .badge-quarterly { background: #fff3cd; color: #856404; }
+    .badge-yearly   { background: #fde8e8; color: #c0392b; }
+
+    .section h2 {
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: #1a1a2e;
+    }
+
+    .checklist {
+      list-style: none;
+    }
+
+    .checklist li {
+      display: flex;
+      gap: 12px;
+      padding: 12px 0;
+      border-bottom: 1px solid #f0f0f0;
+      font-size: 0.95rem;
+      color: #2d3748;
+    }
+
+    .checklist li:last-child { border-bottom: none; }
+
+    .check-icon {
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      background: #f0f0f0;
+      border: 2px solid #e2e8f0;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    .checklist li .label { font-weight: 600; }
+    .checklist li .desc { font-size: 0.85rem; color: #718096; margin-top: 2px; }
+
+    .cta-box {
+      background: #1a1a2e;
+      color: white;
+      border-radius: 12px;
+      padding: 40px 32px;
+      text-align: center;
+      margin-top: 40px;
+    }
+
+    .cta-box h2 {
+      font-size: 1.4rem;
+      font-weight: 700;
+      margin-bottom: 12px;
+    }
+
+    .cta-box p {
+      color: #a0aec0;
+      margin-bottom: 24px;
+      font-size: 0.95rem;
+    }
+
+    .cta-button {
+      display: inline-block;
+      background: #f6a623;
+      color: #1a1a2e;
+      font-weight: 700;
+      padding: 14px 32px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-size: 1rem;
+      transition: opacity 0.2s;
+    }
+
+    .cta-button:hover { opacity: 0.88; }
+
+    footer {
+      text-align: center;
+      padding: 32px 24px;
+      color: #718096;
+      font-size: 0.85rem;
+    }
+
+    footer a { color: #f6a623; text-decoration: none; }
+    footer a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Website Onderhoud Checklist</h1>
+  <p>Alles wat je maandelijks, per kwartaal en jaarlijks moet doen om je website veilig, snel en vindbaar te houden.</p>
+</header>
+
+<main>
+
+  <div class="intro">
+    <p>Deze checklist is samengesteld door <a href="https://nexbridge.nl/diensten/website-onderhoud" target="_blank" rel="noopener">NexBridge</a>, een webbureau gespecialiseerd in website onderhoud voor MKB-bedrijven. Gebruik hem als leidraad voor je eigen onderhoud, of als gespreksstarter met je huidige bureau.</p>
+  </div>
+
+  <div class="section">
+    <div class="section-header">
+      <span class="badge badge-monthly">Maandelijks</span>
+      <h2>Technisch onderhoud</h2>
+    </div>
+    <ul class="checklist">
+      <li>
+        <div class="check-icon"></div>
+        <div>
+          <div class="label">CMS core updates installeren</div>
+          <div class="desc">WordPress, Drupal of ander CMS bijwerken naar de laatste stabiele versie.</div>
+        </div>
+      </li>
+      <li>
+        <div class="check-icon"></div>
+        <div>
+          <div class="label">Plugin en theme updates doorvoeren</div>
+          <div class="desc">Alle actieve plugins en het actieve theme updaten. Inactieve plugins verwijderen.</div>
+        </div>
+      </li>
+      <li>
+        <div class="check-icon"></div>
+        <div>
+          <div class="label">Back-up verifiëren</div>
+          <div class="desc">Controleer of de automatische back-up draait en of de bestanden bereikbaar zijn op een externe locatie.</div>
+        </div>
+      </li>
+      <li>
+        <div class="check-icon"></div>
+        <div>
+          <div class="label">Contactformulier testen</div>
+          <div class="desc">Stuur een testbericht via elk formulier op de site. Controleer of het aankomt.</div>
+        </div>
+      </li>
+      <li>
+        <div class="check-icon"></div>
+        <div>
+          <div class="label">Uptime log checken</div>
+          <div class="desc">Zijn er downtime-momenten geweest? Wat was de oorzaak? Gemiddelde uptime boven 99,9%?</div>
+        </div>
+      </li>
+      <li>
+        <div class="check-icon"></div>
+        <div>
+          <div class="label">Security scan uitvoeren</div>
+          <div class="desc">Malware scan draaien via Wordfence, Sucuri of vergelijkbaar. Verdachte logins controleren.</div>
+        </div>
+      </li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <div class="section-header">
+      <span class="badge badge-quarterly">Per kwartaal</span>
+      <h2>Performance en content</h2>
+    </div>
+    <ul class="checklist">
+      <li>
+        <div class="check-icon"></div>
+        <div>
+          <div class="label">Laadtijd meten via PageSpeed Insights</div>
+          <div class="desc">Score op mobiel boven de 70? LCP onder de 2,5 seconden? Zo niet, dan actie vereist.</div>
+        </div>
+      </li>
+      <li>
+        <div class="check-icon"></div>
+        <div>
+          <div class="label">Core Web Vitals checken in Search Console</div>
+          <div class="desc">Zijn er pagina's gemarkeerd als "Slecht" of "Verbetering nodig"? Los ze op.</div>
+        </div>
+      </li>
+      <li>
+        <div class="check-icon"></div>
+        <div>
+          <div class="label">SSL-certificaat expiratiematum controleren</div>
+          <div class="desc">Minimaal 60 dagen voor verloopdatum verlengen of automatische verlenging verifiëren.</div>
+        </div>
+      </li>
+      <li>
+        <div class="check-icon"></div>
+        <div>
+          <div class="label">Kapotte links opsporen</div>
+          <div class="desc">Screaming Frog of Ahrefs gebruiken om 404-fouten en kapotte externe links te vinden.</div>
+        </div>
+      </li>
+      <li>
+        <div class="check-icon"></div>
+        <div>
+          <div class="label">Content actualiseren</div>
+          <div class="desc">Prijzen, datums, teamleden en diensten controleren op verouderde informatie.</div>
+        </div>
+      </li>
+      <li>
+        <div class="check-icon"></div>
+        <div>
+          <div class="label">Back-up restore testen</div>
+          <div class="desc">Herstel de back-up eenmalig op een testomgeving om te verifiëren dat hij daadwerkelijk werkt.</div>
+        </div>
+      </li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <div class="section-header">
+      <span class="badge badge-yearly">Jaarlijks</span>
+      <h2>Strategie en beveiliging</h2>
+    </div>
+    <ul class="checklist">
+      <li>
+        <div class="check-icon"></div>
+        <div>
+          <div class="label">PHP-versie controleren en updaten</div>
+          <div class="desc">End-of-life PHP versies zijn een beveiligingsrisico. Minimaal PHP 8.2 in 2025.</div>
+        </div>
+      </li>
+      <li>
+        <div class="check-icon"></div>
+        <div>
+          <div class="label">Hostingpakket evalueren</div>
+          <div class="desc">Past de huidige hosting nog bij het verkeer en de eisen? Zijn er snellere of goedkopere alternatieven?</div>
+        </div>
+      </li>
+      <li>
+        <div class="check-icon"></div>
+        <div>
+          <div class="label">Wachtwoorden rouleren</div>
+          <div class="desc">Admin-wachtwoorden van CMS, FTP, hosting en database vervangen. Two-factor authenticatie inschakelen.</div>
+        </div>
+      </li>
+      <li>
+        <div class="check-icon"></div>
+        <div>
+          <div class="label">SEO-posities evalueren</div>
+          <div class="desc">Welke pagina's zijn gestegen of gedaald? Welke content heeft een update nodig om concurrenten bij te houden?</div>
+        </div>
+      </li>
+      <li>
+        <div class="check-icon"></div>
+        <div>
+          <div class="label">Privacybeleid en cookiemelding actualiseren</div>
+          <div class="desc">Voldoet alles nog aan de AVG? Zijn er nieuwe diensten die vermeld moeten worden?</div>
+        </div>
+      </li>
+    </ul>
+  </div>
+
+  <div class="cta-box">
+    <h2>Liever het onderhoud uitbesteden?</h2>
+    <p>NexBridge beheert websites voor MKB-bedrijven in Nederland. Updates, back-ups, monitoring en performance — zonder dat je er zelf naar hoeft om te kijken.</p>
+    <a class="cta-button" href="https://nexbridge.nl/diensten/website-onderhoud" target="_blank" rel="noopener">Bekijk website onderhoud</a>
+  </div>
+
+</main>
+
+<footer>
+  <p>Samengesteld door <a href="https://nexbridge.nl" target="_blank" rel="noopener">NexBridge</a> &mdash; webbureau voor het MKB &mdash; Warmenhuizen, Nederland</p>
+</footer>
+
+</body>
+</html>
