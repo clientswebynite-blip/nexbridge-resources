@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://clientswebynite-blip.github.io/nexbridge-resources/sitemap.xml

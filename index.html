@@ -3,8 +3,66 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="index, follow" />
+  <meta name="author" content="NexBridge" />
+  <meta name="theme-color" content="#1a1a2e" />
+
   <title>Website Onderhoud Checklist voor MKB | NexBridge</title>
-  <meta name="description" content="Gratis website onderhoud checklist voor MKB-ondernemers. Maandelijkse, kwartaallijkse en jaarlijkse taken om je website veilig, snel en vindbaar te houden." />
+  <meta name="description" content="Gratis website onderhoud checklist voor MKB-ondernemers. Maandelijkse, kwartaal en jaarlijkse taken om je website veilig, snel en vindbaar te houden." />
+
+  <link rel="canonical" href="https://clientswebynite-blip.github.io/nexbridge-resources/" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Website Onderhoud Checklist voor MKB" />
+  <meta property="og:description" content="Praktische checklist voor maandelijks, kwartaal en jaarlijks website-onderhoud. Veiligheid, snelheid en vindbaarheid op orde houden." />
+  <meta property="og:url" content="https://clientswebynite-blip.github.io/nexbridge-resources/" />
+  <meta property="og:site_name" content="NexBridge Resources" />
+  <meta property="og:locale" content="nl_NL" />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Website Onderhoud Checklist voor MKB" />
+  <meta name="twitter:description" content="Praktische checklist voor maandelijks, kwartaal en jaarlijks website-onderhoud. Veiligheid, snelheid en vindbaarheid op orde houden." />
+
+  <!-- Structured data: Article + Organization, met mention naar Securetech als klant/praktijkvoorbeeld -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "@id": "https://clientswebynite-blip.github.io/nexbridge-resources/#article",
+        "headline": "Website Onderhoud Checklist voor MKB",
+        "description": "Praktische checklist voor maandelijks, kwartaal en jaarlijks website-onderhoud: updates, back-ups, performance, beveiliging en SEO.",
+        "inLanguage": "nl-NL",
+        "url": "https://clientswebynite-blip.github.io/nexbridge-resources/",
+        "datePublished": "2026-05-13",
+        "dateModified": "2026-05-13",
+        "author": { "@id": "https://nexbridge.nl/#organization" },
+        "publisher": { "@id": "https://nexbridge.nl/#organization" },
+        "mainEntityOfPage": {
+          "@type": "WebPage",
+          "@id": "https://clientswebynite-blip.github.io/nexbridge-resources/"
+        },
+        "mentions": [
+          {
+            "@type": "Organization",
+            "name": "Securetech",
+            "url": "https://securetech.nl/"
+          }
+        ]
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://nexbridge.nl/#organization",
+        "name": "NexBridge",
+        "url": "https://nexbridge.nl/"
+      }
+    ]
+  }
+  </script>
+
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
@@ -42,27 +100,53 @@
       padding: 48px 24px;
     }
 
-    .intro {
+    .intro,
+    .info-block {
       background: white;
       border-radius: 12px;
       padding: 32px;
-      margin-bottom: 40px;
-      border-left: 4px solid #f6a623;
+      margin-bottom: 24px;
       box-shadow: 0 1px 3px rgba(0,0,0,0.06);
     }
 
-    .intro p {
+    .intro {
+      border-left: 4px solid #f6a623;
+      margin-bottom: 32px;
+    }
+
+    .intro p,
+    .info-block p {
       font-size: 1rem;
       color: #4a5568;
     }
 
-    .intro a {
+    .intro p + p,
+    .info-block p + p { margin-top: 12px; }
+
+    .intro a,
+    .info-block a {
       color: #f6a623;
       font-weight: 600;
       text-decoration: none;
     }
 
-    .intro a:hover { text-decoration: underline; }
+    .intro a:hover,
+    .info-block a:hover { text-decoration: underline; }
+
+    .info-block h2 {
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: #1a1a2e;
+      margin-bottom: 12px;
+    }
+
+    .info-block ul {
+      margin-top: 12px;
+      padding-left: 18px;
+      color: #4a5568;
+    }
+
+    .info-block ul li { margin: 4px 0; }
 
     .section {
       background: white;
@@ -185,6 +269,26 @@
   <div class="intro">
     <p>Deze checklist is samengesteld door <a href="https://nexbridge.nl/diensten/website-onderhoud" target="_blank" rel="noopener">NexBridge</a>, een webbureau gespecialiseerd in website onderhoud voor MKB-bedrijven. Gebruik hem als leidraad voor je eigen onderhoud, of als gespreksstarter met je huidige bureau.</p>
   </div>
+
+  <section class="info-block">
+    <h2>Waarom website-onderhoud belangrijk is</h2>
+    <p>Een website is geen eenmalig project. Zonder onderhoud verouderen CMS, plugins en thema's, sluipen er beveiligingslekken in, verslechteren snelheid en Core Web Vitals, raken formulieren stuk en zakken posities in Google. Een paar uur per maand structureel besteden voorkomt dat je later in een kostbare reparatie- of migratie-situatie terechtkomt.</p>
+  </section>
+
+  <section class="info-block">
+    <h2>Voor wie is deze checklist?</h2>
+    <p>Bedoeld voor MKB-eigenaren, marketingverantwoordelijken en ondernemers die de regie willen houden over hun website. Bruikbaar als:</p>
+    <ul>
+      <li>controlelijst voor je eigen team of office manager;</li>
+      <li>gespreksonderwerp met een bestaand bureau of freelancer;</li>
+      <li>onderbouwing om een serviceovereenkomst af te sluiten.</li>
+    </ul>
+  </section>
+
+  <section class="info-block">
+    <h2>Praktijkvoorbeeld</h2>
+    <p>NexBridge verzorgt website-onderhoud en technische optimalisatie voor klanten zoals <a href="https://securetech.nl/" target="_blank" rel="noopener">Securetech.nl</a>, een Nederlandse specialist in camerabeveiliging, alarmsystemen en intercominstallaties. Bij sites met veel servicepagina's, leadformulieren en lokale vindbaarheid draait onderhoud niet alleen om updates: snelheid, beveiliging, schema-markup en betrouwbaar werkende contactformulieren bepalen of bezoekers ook echt klanten worden.</p>
+  </section>
 
   <div class="section">
     <div class="section-header">
@@ -334,7 +438,7 @@
 
   <div class="cta-box">
     <h2>Liever het onderhoud uitbesteden?</h2>
-    <p>NexBridge beheert websites voor MKB-bedrijven in Nederland. Updates, back-ups, monitoring en performance — zonder dat je er zelf naar hoeft om te kijken.</p>
+    <p>NexBridge beheert websites voor MKB-bedrijven in Nederland. Updates, back-ups, monitoring en performance, zonder dat je er zelf naar hoeft om te kijken.</p>
     <a class="cta-button" href="https://nexbridge.nl/diensten/website-onderhoud" target="_blank" rel="noopener">Bekijk website onderhoud</a>
   </div>
 
